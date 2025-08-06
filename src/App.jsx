@@ -5,7 +5,7 @@ import { TokenLaunchpad } from "./components/TokenLaunchpad";
 import "@solana/wallet-adapter-react-ui/styles.css";
 
 function App() {
-  const endpoint = "https://solana-devnet.g.alchemy.com/v2/OmpV8pByLQt4GL68rAeSLc9iKtIgy7ly";
+  const endpoint = "https://solana-devnet.g.alchemy.com/v2/79z1A4hyQm9CpeEMl00Zi";
 
   const wallets = [
     new PhantomWalletAdapter(),
